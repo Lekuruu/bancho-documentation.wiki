@@ -24,6 +24,18 @@ followed by the **packet content**, which depends on the packet id.
 |  ?   |          |   Content    |
 
 If the compression boolean is true, the content is compressed with gzip.
+Please note that modern clients don't support compression anymore!
+
+### Example
+
+Here is an example for the [[LoginReply|5 LoginReply]] packet:
+
+```
+05 00 00 04 00 00 00 64 00 00 00
+```
+
+In this case, the *packet id* is **5** and the *packet size* is **4**.
+The *content* contains an integer, which represents the user id of the player that is connecting to the server **100**.
 
 ## Legacy Header
 
@@ -36,14 +48,3 @@ In version b323 and below, the header looks a bit different:
 |  ?   |          |   Content    |
 
 The gzip compression is enabled by default in these versions.
-
-### Example
-
-Here is an example for the [[LoginReply|5 LoginReply]] packet:
-
-```
-05 00 00 04 00 00 00 64 00 00 00
-```
-
-In this case, the *packet id* is **5** and the *packet size* is **4**.
-The *content* contains an integer, which represents the user id of the player that is connecting to the server **100**.
