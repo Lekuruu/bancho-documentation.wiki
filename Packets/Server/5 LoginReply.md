@@ -3,9 +3,9 @@ If the login failed, it contains an error code, that the client can use to give 
 
 Please read [[this page|Login]] for more information.
 
-| Size | Datatype |     Description      |
-|:----:|:--------:|:--------------------:|
-|  4   |   sInt   | UserId or Error Code |
+| Size | Datatype |      Description      |
+|:----:|:--------:|:---------------------:|
+|  4   |   sInt   | User ID or Error Code |
 
 Here are the possible error codes:
 
