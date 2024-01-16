@@ -56,7 +56,7 @@ If a client is running under wine, then the string will just contain "runningund
 
 ### Unique IDs
 
-Unique ids are used to identify new PC's and inform the player about them.
+Unique ids are used to identify new devices and inform the player about them.
 
 The **first one** is a md5 hashed **registry key** ("Software\\osu!\\UninstallID"), that is randomly generated when you first open the game.
 
