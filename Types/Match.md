@@ -1,5 +1,3 @@
-# Match
-
 The bMatch type has changed a lot over the years. The current format looks like this:
 
 | Size |  Datatype  | Description                                  |

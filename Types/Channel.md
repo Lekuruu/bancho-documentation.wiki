@@ -1,5 +1,3 @@
-# Channel
-
 | Size |  Datatype  | Description |
 |:----:|:----------:|:------------|
 |      | [[String]] | Name        |

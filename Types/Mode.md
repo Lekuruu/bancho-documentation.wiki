@@ -1,5 +1,3 @@
-# Mode
-
 |     Name     | Value |
 |     :--:     | :---: |
 |     Osu      |   0   |

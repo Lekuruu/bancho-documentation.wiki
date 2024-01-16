@@ -1,5 +1,3 @@
-# UserPresenceBundle
-
 | Size |  Datatype  |   Description   |
 | :--: |  :------:  |   :---------:   |
 |  2   |   sShort   |  Bundle Length  |

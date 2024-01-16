@@ -1,5 +1,3 @@
-# String
-
 A string has three parts; a single byte which will be either 0x00, indicating that the next two parts are not present, or 0x0b, indicating that the next two parts are present. 
 
 If it is 0x0b, there will then be a **ULEB128**, representing the byte length of the following string, and then the string itself, encoded in UTF-8.

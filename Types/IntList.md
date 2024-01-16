@@ -1,5 +1,3 @@
-# IntList
-
 | Size |  Datatype  | Description |
 |:----:|:----------:|:------------|
 |  2   |   sShort   | Length      |

@@ -1,5 +1,3 @@
-# ReplayFrame
-
 | Size |    Datatype     | Description           |
 |:----:|:---------------:|:----------------------|
 |  1   | [[ButtonState]] | What keys are pressed |

@@ -1,5 +1,3 @@
-# Grade
-
 | Name | Value |
 | :--: | :---: |
 |  XH  |   0   |

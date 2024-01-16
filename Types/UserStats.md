@@ -1,5 +1,3 @@
-# UserStats
-
 | Size |     Datatype     | Description  |
 |:----:|:----------------:|:-------------|
 |  4   |       sInt       | UserId       |

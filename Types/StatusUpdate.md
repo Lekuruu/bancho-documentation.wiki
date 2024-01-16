@@ -1,5 +1,3 @@
-# StatusUpdate
-
 | Size |   Datatype    | Description |
 |:----:|:-------------:|:------------|
 |  1   |  [[Status]]   | Status      |

@@ -1,5 +1,3 @@
-# Mods
-
 |     Name            |  Value  |
 |     :--:            |  :---:  |
 | NoMod               |    0    |

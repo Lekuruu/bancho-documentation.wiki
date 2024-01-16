@@ -1,5 +1,3 @@
-# ReplayFrameBundle
-
 | Size |         Datatype         | Description           |
 |:----:|:------------------------:|:----------------------|
 |  4   |           sInt           | "Extra"               |

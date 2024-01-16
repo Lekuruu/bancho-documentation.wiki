@@ -1,5 +1,3 @@
-# ReplayAction
-
 |     Name      | Value |
 |     :--:      | :---: |
 | Standard      |   0   |

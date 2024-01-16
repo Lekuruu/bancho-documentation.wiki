@@ -1,5 +1,3 @@
-# BeatmapInfo
-
 This type contains information about a beatmap, and the user's personal records on the map.
 
 | Size |   Datatype   | Description  |

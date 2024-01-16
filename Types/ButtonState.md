@@ -1,5 +1,3 @@
-# ButtonState
-
 This is used inside the [[ReplayFrame]], to tell what keys are being pressed.
 
 | Name   | Value |

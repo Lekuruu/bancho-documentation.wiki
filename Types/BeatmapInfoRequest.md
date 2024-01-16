@@ -1,5 +1,3 @@
-# BeatmapInfoRequest
-
 A packet to request beatmap information and personal records.
 The server will respond with the [[BeatmapInfoReply]] packet afterwards.
 

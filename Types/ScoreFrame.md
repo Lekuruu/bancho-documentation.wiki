@@ -1,5 +1,3 @@
-# ScoreFrame
-
 | Size | Datatype | Description  |
 | :--: | :------: | :----------  |
 |  4   |   sInt   |    Time      |

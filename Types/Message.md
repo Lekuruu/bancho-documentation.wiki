@@ -1,5 +1,3 @@
-# Message
-
 | Size |  Datatype  | Description              |
 |:----:|:----------:|:-------------------------|
 |      | [[String]] | Sender (Name)            |

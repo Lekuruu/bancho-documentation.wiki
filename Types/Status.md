@@ -1,5 +1,3 @@
-# Status
-
 |     Name     | Value |
 |     :--:     | :---: |
 | Idle         |   0   |
