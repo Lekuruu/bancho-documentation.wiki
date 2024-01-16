@@ -1,0 +1,1 @@
+Sent from the client, after it received a [[Ping|8 Ping]] packet.
