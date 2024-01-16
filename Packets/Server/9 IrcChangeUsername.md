@@ -5,4 +5,5 @@ This gets sent to every client, when an IRC user changes their nickname. This wi
 |      | [[String]] |   Content   |
 
 The format for it looks like this:
+
 ```oldname>>>>newname```
