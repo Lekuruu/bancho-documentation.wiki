@@ -1,7 +1,7 @@
 | Size | Datatype | Description  |
 |:----:|:--------:|:-------------|
 |  4   |   sInt   | Time         |
-|  1   |   char   | SlotId       |
+|  1   |   char   | slotId       |
 |  2   |  uShort  | count300     |
 |  2   |  uShort  | count100     |
 |  2   |  uShort  | count50      |
@@ -16,7 +16,7 @@
 |  1   |   char   | tagByte      |
 
 > [!NOTE]
-> The SlotId is only used in multiplayer, and is used to identify a slot on the client side.
+> The slotId is only used in multiplayer, and is used to identify a slot on the client side.
 > The server has to set that value manually.
 
 > [!NOTE]
