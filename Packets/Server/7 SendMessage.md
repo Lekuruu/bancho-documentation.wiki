@@ -1,4 +1,4 @@
-Sent when somebody wrote a message inside a channel or a pm.
+This will send a message to the client, from a channel or user.
 
 | Size |  Datatype   | Description |
 |:----:|:-----------:|:-----------:|
