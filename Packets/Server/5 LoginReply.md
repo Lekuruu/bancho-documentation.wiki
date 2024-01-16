@@ -20,3 +20,6 @@ Here are the possible error codes:
 |    -2    | Update is needed                                        |
 |    -1    | Username/Password incorrect                             |
 | User ID  | Player has successfully logged in                       |
+
+> [!IMPORTANT]
+> Modern clients can interpret the "-4" error, as being banned
