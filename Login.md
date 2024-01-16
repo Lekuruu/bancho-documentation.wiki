@@ -32,7 +32,7 @@ The client info is separated by "|" and contains the following information:
 |         Name          | Description                         |
 |:---------------------:|:------------------------------------|
 |      Build Name       | The client version (e.g. b20130303) |
-|      UTC Offset       | The UTC offset of the PC            |
+|      UTC Offset       | The UTC offset of the Device        |
 | Display City Location | Either 1 or 0 (True/False)          |
 |      Client Hash      | See below                           |
 |    Friendonly DMs     | Either 1 or 0 (True/False)          |
