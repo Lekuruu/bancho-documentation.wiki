@@ -10,4 +10,26 @@
         - Packets
             ...
         - Types
-            ...
+            - [[BeatmapInfo]]
+            - [[BeatmapInfoReply]]
+            - [[BeatmapInfoRequest]]
+            - [[ButtonState]]
+            - [[Channel]]
+            - [[Grade]]
+            - [[IntList]]
+            - [[Match]]
+            - [[MatchJoin]]
+            - [[Message]]
+            - [[Mode]]
+            - [[Mods]]
+            - [[QuitState]]
+            - [[ReplayAction]]
+            - [[ReplayFrame]]
+            - [[ReplayFrameBundle]]
+            - [[ScoreFrame]]
+            - [[Status]]
+            - [[StatusUpdate]]
+            - [[String]]
+            - [[UserPresence]]
+            - [[UserPresenceBundle]]
+            - [[UserStats]]
