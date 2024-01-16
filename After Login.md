@@ -39,7 +39,7 @@ Reference: [[72 FriendsList]]
 A list of channels, including their name, description and user count.
 When all channels have been sent, the client will get a "ChannelListComplete" packet.
 
-Reference: [[Channels]] ([[65 ChannelAvailable]], [[67 ChannelAvailableAutojoin]], [[89 ChannelInfoComplete]])
+Reference: [[Chat]] ([[65 ChannelAvailable]], [[67 ChannelAvailableAutojoin]], [[89 ChannelInfoComplete]])
 
 ### Online Players
 
