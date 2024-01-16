@@ -3,9 +3,9 @@ If the login failed, it contains an error code, that the client can use to give 
 
 Please read [[this page|Login]] for more information.
 
-| Size | Datatype |      Description      |
-|:----:|:--------:|:---------------------:|
-|  4   |   sInt   | User ID or Error Code |
+| Size | Datatype |     Description      |
+|:----:|:--------:|:--------------------:|
+|  4   |   sInt   | UserId or Error Code |
 
 Here are the possible error codes:
 
@@ -19,7 +19,7 @@ Here are the possible error codes:
 |    -3    |     b600      | The account was banned                                  |
 |    -2    |   b282.test   | Update is needed                                        |
 |    -1    |   b282.test   | Username/Password incorrect                             |
-| User ID  |               | Player has successfully logged in                       |
+|  UserId  |               | Player has successfully logged in                       |
 
 > [!IMPORTANT]
 > Modern clients can interpret the "-4" error, as being banned

@@ -4,4 +4,4 @@ Instead of sending every user with their stats, you just send the user id to the
 
 | Size | Datatype | Description |
 |:----:|:--------:|:------------|
-|  4   |   sInt   | Player ID   |
+|  4   |   sInt   | PlayerId    |

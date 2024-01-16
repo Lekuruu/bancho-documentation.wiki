@@ -1,5 +1,5 @@
 As explained in the previous document, the client will nowadays connect over **HTTPS**, under **c.ppy.sh**.
-However, in 2008 until late 2013, the clients were connecting over TCP on port **13381**, with basically the same behaviour as today.
+However, in 2008 until late 2013, the clients were connecting over TCP on ports **13380 to 13384**, with basically the same behaviour as today.
 
 The first version of "bancho" as we know it was b282.test, and last version to use the TCP-Bancho, was b20130815 according to changelogs.
 
@@ -14,7 +14,7 @@ followed by the **packet content**, which depends on the packet id.
 
 | Size | Datatype | Description  |
 |:----:|:--------:|:------------:|
-|  2   |  uShort  |  Packet ID   |
+|  2   |  uShort  |   PacketId   |
 |  1   | boolean  | Compression  |
 |  4   |   uInt   | Content Size |
 |  ?   |          |   Content    |
@@ -39,7 +39,7 @@ In version b323 and below, the header looks a bit different:
 
 | Size | Datatype | Description  |
 |:----:|:--------:|:------------:|
-|  2   |  uShort  |  Packet ID   |
+|  2   |  uShort  |   PacketId   |
 |  4   |   uInt   | Content Size |
 |  ?   |          |   Content    |
 

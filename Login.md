@@ -18,7 +18,7 @@ The server will then respond with a [[LoginReply|5 LoginReply]] packet, containi
 |    -3    | The account was banned                                  |
 |    -2    | Update is needed                                        |
 |    -1    | Username/Password incorrect                             |
-| User ID  | Player has successfully logged in                       |
+|  UserId  | Player has successfully logged in                       |
 
 ### After Login
 
@@ -46,8 +46,8 @@ The client hash is separated by ":" and contains the following information:
 |  Executable Name Hash   | MD5 hash of the executable name (osu!.exe) |
 |   Network Interfaces    | See below                                  |
 | Network Interfaces Hash | MD5 hash of all physical addresses         |
-|        Unique ID        | See below                                  |
-|        Unique ID        | See below                                  |
+|        UniqueId         | See below                                  |
+|        UniqueId         | See below                                  |
 
 ### Network Interfaces
 
