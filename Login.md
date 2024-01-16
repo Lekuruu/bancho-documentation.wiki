@@ -1,5 +1,3 @@
-# Login
-
 When the client has established a connection to the server, it will send the following information separated by "\\r\\n":
 
 |    Name     | Description                           |

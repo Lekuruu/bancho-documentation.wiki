@@ -1,5 +1,3 @@
-# After Login
-
 The server will send some packets after the login was successful.
 
 **NOTE:**

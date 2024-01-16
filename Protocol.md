@@ -1,5 +1,3 @@
-# Protocol
-
 As explained in the previous document, the client will nowadays connect over **HTTPS**, under **c.ppy.sh**.
 However, in 2008 until late 2013, the clients were connecting over TCP on port **13381**, with basically the same behaviour as today.
 
