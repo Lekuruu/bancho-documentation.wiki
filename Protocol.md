@@ -1,6 +1,8 @@
 As explained in the previous document, the client will nowadays connect over **HTTPS**, under **c.ppy.sh**.
 However, in 2008 until late 2013, the clients were connecting over TCP on port **13381**, with basically the same behaviour as today.
 
+The first version of "bancho" as we know it was b282.test, and last version to use the TCP-Bancho, was b20130815 according to changelogs.
+
 If a connection has been established, the client needs to login,
 before it can interact with the server.
 *See [[Login]]*
