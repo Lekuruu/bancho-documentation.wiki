@@ -23,7 +23,7 @@ The server will then respond with a [[LoginReply|5 LoginReply]] packet, containi
 ### After Login
 
 The server will send some additional packets after the login was successful.
-*See [[After Login]]*
+*See [[After Login]]*.
 
 ## Client Info
 
