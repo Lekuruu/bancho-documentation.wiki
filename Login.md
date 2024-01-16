@@ -10,6 +10,8 @@ The server will then respond with a LoginReply packet, containing either the pla
 
 | Response | Description                                             |
 |:--------:|:--------------------------------------------------------|
+|    -8    | The player needs to verify their device on the website  |
+|    -7    | The player reset their password                         |
 |    -6    | The player is using a test build and is not a supporter |
 |    -5    | A server-side error occurred                            |
 |    -4    | The account was not yet activated                       |
