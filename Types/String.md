@@ -2,7 +2,7 @@ A string has three parts; a single byte which will be either 0x00, indicating th
 
 If it is 0x0b, there will then be a **ULEB128**, representing the byte length of the following string, and then the string itself, encoded in UTF-8.
 
-(https://osu.ppy.sh/wiki/en/Client/File_formats/Osr_%28file_format%29#data-types)
+Reference: https://osu.ppy.sh/wiki/en/Client/File_formats/Osr_%28file_format%29#data-types
 
 **Example**:
 
