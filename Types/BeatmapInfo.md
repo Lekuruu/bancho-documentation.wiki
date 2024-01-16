@@ -13,17 +13,16 @@ This type contains information about a beatmap, and the user's personal records 
 |  1   | [[Grade]]  | ManiaRank    |
 |      | [[String]] | Beatmap MD5  |
 
-::: info
-The "Ranked" value contains the submission status:
 
-- 1: Ranked
-- 2: Approved
-- 3: Pending
-:::
+> [!NOTE]
+> The "Ranked" value contains the submission status:
+>
+> - 1: Ranked
+> - 2: Approved
+> - 3: Pending
 
-::: info
-The "Id" is the index of the requested filename, or `-1` if it was a requested BeatmapId.
-:::
+> [!NOTE]
+> The "Id" is the index of the requested filename, or `-1` if it was a requested BeatmapId.
 
 In versions **b20121008** and lower, the ManiaRank is not present anymore:
 

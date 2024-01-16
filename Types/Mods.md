@@ -25,6 +25,5 @@
 | FadeIn              | 1048576 |
 | Random              | 2097152 |
 
-::: info
-The mods are bit masked, so that they can be combined into one integer.
-:::
+> [!NOTE]
+> The mods are bit masked, so that they can be combined into one integer.
