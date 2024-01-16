@@ -1,4 +1,4 @@
-| Size |  Datatype  | Description |
-|:----:|:----------:|:------------|
-|  2   |   sShort   | Length      |
-|      | List[sInt] | Int List    |
+| Size |   Datatype   | Description |
+|:----:|:------------:|:------------|
+|  2   |    sShort    | Length      |
+|      | List of sInt | Int List    |
