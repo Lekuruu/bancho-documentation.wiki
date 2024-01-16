@@ -6,7 +6,7 @@ When the client has established a connection to the server, it will send the fol
 |  Password   | The md5 hash of the player's password |
 | Client Info | See below                             |
 
-The server will then respond with a LoginReply packet, containing either the player id or an error:
+The server will then respond with a [[LoginReply|5 LoginReply]] packet, containing either the player id or an error:
 
 | Response | Description                                             |
 |:--------:|:--------------------------------------------------------|
