@@ -1,6 +1,6 @@
 # LoginReply
 
-Please read [[Login|this page]] for more information.
+Please read [[this page|Login]] for more information.
 
 | Size | Datatype |     Description      |
 |:----:|:--------:|:--------------------:|
