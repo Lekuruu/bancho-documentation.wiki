@@ -1,7 +1,7 @@
 The server will send some packets after the login was successful.
 
 > [!NOTE]
-> In order to perform a full login, the client needs to join #osu. The client will only display the "Welcome to Bancho!" text if this is done. Else it will just be stuck at the "Receiving Data" text.
+> In order to perform a full login, the client needs to join `#osu`. The client will only display the *"Welcome to Bancho!"* text if this is done. Else it will just be stuck at the *"Receiving Data"* text.
 
 ### Login Reply
 
