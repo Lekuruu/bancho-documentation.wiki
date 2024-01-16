@@ -39,7 +39,7 @@ The gzip compression is enabled by default in these versions.
 
 ### Example
 
-Here is an example for the [[LoginReply]] packet:
+Here is an example for the [[LoginReply|5 LoginReply]] packet:
 
 ```
 05 00 00 04 00 00 00 64 00 00 00
