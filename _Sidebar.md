@@ -1,5 +1,6 @@
 - [[Home]]
-    - [[Protocol]]
+    - Protocol
+        - [[Introduction|Protocol]]
         - [[Login]]
             - [[After Login]]
         - [[Players]]
