@@ -23,5 +23,3 @@ Here are the possible error codes:
 
 > [!IMPORTANT]
 > Modern clients can interpret the "-4" error, as being banned
-
-
