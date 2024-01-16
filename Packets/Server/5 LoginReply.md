@@ -1,5 +1,22 @@
+This will contain the id of the user that is logging in.
+If the login failed, it contains an error code, that the client can use to give the player more information.
+
 Please read [[this page|Login]] for more information.
 
 | Size | Datatype |     Description      |
 |:----:|:--------:|:--------------------:|
 |  4   |   sInt   | UserId or Error Code |
+
+Here are the possible error codes:
+
+| Response | Description                                             |
+|:--------:|:--------------------------------------------------------|
+|    -8    | The player needs to verify their device on the website  |
+|    -7    | The player reset their password                         |
+|    -6    | The player is using a test build and is not a supporter |
+|    -5    | A server-side error occurred                            |
+|    -4    | The account was not yet activated                       |
+|    -3    | The account was banned                                  |
+|    -2    | Update is needed                                        |
+|    -1    | Username/Password incorrect                             |
+| User ID  | Player has successfully logged in                       |
