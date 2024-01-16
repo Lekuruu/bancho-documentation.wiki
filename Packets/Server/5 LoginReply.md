@@ -1,5 +1,3 @@
-# LoginReply
-
 Please read [[this page|Login]] for more information.
 
 | Size | Datatype |     Description      |
