@@ -27,7 +27,7 @@ In versions **b20120725** and lower, the pp is not present anymore:
 
 ---
 
-As explained in [[this document|11 UserStats]], the user stats changed a lot on how they work in versions **b1700** and below.
+As explained in [[this document|11 UserStats]], the user stats changed a lot on how they work in versions **b1717** and below.
 Here we need to introduce a new enum, called "Completeness", which determines how much data to read:
 
 |    Name    | Value |
