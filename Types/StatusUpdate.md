@@ -9,7 +9,9 @@ The current format for the bStatusUpdate looks like this:
 |  1   |  [[Mode]]  | Play Mode   |
 |  4   |    sInt    | BeatmapId   |
 
-In b20120812, the mods datatype was changed to a uShort:
+---
+
+In **b20120812**, the mods datatype was changed to a uShort:
 
 | Size |  Datatype  | Description |
 |:----:|:----------:|:------------|
@@ -20,7 +22,9 @@ In b20120812, the mods datatype was changed to a uShort:
 |  1   |  [[Mode]]  | Play Mode   |
 |  4   |    sInt    | BeatmapId   |
 
-In b1700, there was a boolean, which determined if the client updated their beatmap:
+---
+
+In **b1700**, there was a boolean, which determined if the client updated their beatmap:
 
 | Size |  Datatype  | Description   |
 |:----:|:----------:|:--------------|
@@ -34,7 +38,9 @@ In b1700, there was a boolean, which determined if the client updated their beat
 
 i.e. the full status update was only read, if the BeatmapUpdate was true.
 
-In b483, the BeatmapId and Mode is not present anymore:
+---
+
+In **b483**, the BeatmapId and Mode is not present anymore:
 
 | Size |  Datatype  | Description   |
 |:----:|:----------:|:--------------|
@@ -44,7 +50,9 @@ In b483, the BeatmapId and Mode is not present anymore:
 |      | [[String]] | *Beatmap MD5* |
 |  2   |  [[Mods]]  | *Mods*        |
 
-In b337, the BeatmapUpdate boolean is not present anymore:
+---
+
+In **b337**, the BeatmapUpdate boolean is not present anymore:
 
 | Size |  Datatype  | Description |
 |:----:|:----------:|:------------|
