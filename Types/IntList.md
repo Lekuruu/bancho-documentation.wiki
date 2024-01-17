@@ -1,4 +1,4 @@
-From b1788 until today, this format is used:
+From **b1788** until today, this format is used:
 
 | Size |   Datatype   | Description |
 |:----:|:------------:|:------------|
