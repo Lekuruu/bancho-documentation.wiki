@@ -40,5 +40,3 @@ In **b20121119**, the "AvatarExtension" enum was added:
 |  4   |      float      | Latitude      |
 |  4   |      sInt       | Rank          |
 |  1   |      char       | Mode          |
-
-The packet was initially introduced in **b1788**.
