@@ -19,8 +19,7 @@ Reference: [[71 LoginPermissions]]
 
 ### Player Presence & Stats
 
-This contains information about the player that is logging in. In the early versions of bancho, this
-was accessible in a single packet, but was later split up to two packets, to improve performance.
+This contains information about the player that is logging in. In the early versions of bancho, this was accessible in a single packet, but was later split up to two packets, to improve performance.
 
 Reference: [[Players]] ([[11 UserStats]], [[83 UserPresence]])
 
