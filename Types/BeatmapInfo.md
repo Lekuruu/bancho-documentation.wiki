@@ -24,6 +24,8 @@ This type contains information about a beatmap, and the user's personal records 
 > [!NOTE]
 > The "Id" is the index of the requested filename, or `-1` if it was a requested BeatmapId.
 
+---
+
 In versions **b20121008** and lower, the ManiaRank is not present anymore:
 
 | Size |  Datatype  | Description  |

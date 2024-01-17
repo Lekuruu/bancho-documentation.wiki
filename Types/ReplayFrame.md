@@ -6,7 +6,9 @@
 |  4   |      float      | MouseY                |
 |  4   |      sInt       | Time                  |
 
-The format is a bit different in b338, where the ButtonState was not present:
+---
+
+The format is a bit different in **b338**, where the ButtonState was not present:
 
 | Size | Datatype | Description |
 |:----:|:--------:|:------------|

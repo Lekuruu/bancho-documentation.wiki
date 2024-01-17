@@ -17,6 +17,8 @@ The current enum for the Status looks like this:
 | Multiplaying |  12   |
 |  OsuDirect   |  13   |
 
+---
+
 There we're a few changes in b337:
 
 |    Name     | Value |
@@ -35,4 +37,4 @@ There we're a few changes in b337:
 |   Paused    |  11   |
 |    Lobby    |  12   |
 
-Additionally, the client's stats would only update, if the "StatsUpdate" status was set.
+Additionally, the client's stats would **only update**, if the "StatsUpdate" status was set.
