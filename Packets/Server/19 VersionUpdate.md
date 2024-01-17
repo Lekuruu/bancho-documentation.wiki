@@ -1,0 +1,1 @@
+This packet will let the client check for an update.
