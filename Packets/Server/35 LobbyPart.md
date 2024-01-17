@@ -5,4 +5,4 @@ However, this was unused later on.
 
 | Size | Datatype | Description |
 |:----:|:--------:|:-----------:|
-|      |   sInt   |   UserId    |
+|  4   |   sInt   |   UserId    |
