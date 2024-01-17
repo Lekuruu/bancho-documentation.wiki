@@ -74,7 +74,7 @@ And lastly, if it's set to `Full`:
 |  4   |      float       | Latitude        |
 
 > [!NOTE]
-> The city should be left empty, if the `Display City Location` is set to false in the [[Client Info|Login]].
+> The city should be left empty, if the `Display City Location` is set to false in the [[Client Info|Login#client-info]].
 
 In b338, the "Rank" datatype was changed:
 
