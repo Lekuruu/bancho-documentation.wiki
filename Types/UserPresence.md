@@ -31,7 +31,7 @@ In **b20121119**, the "AvatarExtension" enum was added:
 |:----:|:---------------:|:--------------|
 |  4   |      sInt       | UserId        |
 |      |   [[String]]    | Username      |
-|  1   | AvatarExtension | Username      |
+|  1   | AvatarExtension |               |
 |  1   |      char       | Timezone + 24 |
 |  1   |      char       | CountryId     |
 |      |   [[String]]    | City          |
