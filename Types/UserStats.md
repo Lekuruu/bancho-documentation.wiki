@@ -11,7 +11,9 @@ The following structure is used until today:
 |  4   |       sInt       | Rank         |
 |  2   |      sShort      | PP           |
 
-In versions b20120725 and lower, the pp is not present anymore:
+---
+
+In versions **b20120725** and lower, the pp is not present anymore:
 
 | Size |     Datatype     | Description  |
 |:----:|:----------------:|:-------------|
@@ -23,7 +25,9 @@ In versions b20120725 and lower, the pp is not present anymore:
 |  8   |    sLongLong     | Total Score  |
 |  4   |       sInt       | Rank         |
 
-As explained in [[this document|11 UserStats]], the user stats changed a lot on how they work in versions b1700 and below.
+---
+
+As explained in [[this document|11 UserStats]], the user stats changed a lot on how they work in versions **b1700** and below.
 Here we need to introduce a new enum, called "Completeness", which determines how much data to read:
 
 |    Name    | Value |
@@ -76,6 +80,8 @@ And lastly, if it's set to `Full`:
 > [!NOTE]
 > The city should be left empty, if the `Display City Location` is set to false in the [[Client Info|Login#client-info]].
 
+---
+
 In b338, the "Rank" datatype was changed:
 
 | Size |     Datatype     | Description  |
@@ -89,7 +95,9 @@ In b338, the "Rank" datatype was changed:
 |  8   |      sLong       | Total Score  |
 |  2   |      uShort      | Rank         |
 
-In b337, the "Completeness" is not present anymore. Instead there is a boolean, called "newstats", that determines if there are... well... new stats.
+---
+
+In **b337**, the "Completeness" is not present anymore. Instead there is a boolean, called "newstats", that determines if there are... well... new stats.
 
 Here is an example when the boolean is false:
 
