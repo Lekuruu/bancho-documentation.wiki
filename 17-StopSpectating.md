@@ -1,0 +1,1 @@
+The client wants to stop spectating. (Read more at [[Spectating]])
