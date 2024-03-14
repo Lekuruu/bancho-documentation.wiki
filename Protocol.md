@@ -41,6 +41,6 @@ In version b323 and below, the header looks a bit different:
 |:----:|:--------:|:------------:|
 |  2   |  uShort  |   PacketId   |
 |  4   |   uInt   | Content Size |
-|  ?   |          |   Content    |
+|      |          |   Content    |
 
 The gzip compression is enabled by default in these versions.
