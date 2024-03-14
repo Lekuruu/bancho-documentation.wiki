@@ -1,0 +1,1 @@
+The client requests their status/presence, which the server will respond to with a [[11 UserStats]] packet.
