@@ -61,3 +61,7 @@ Unique ids are used to identify new devices and inform the player about them.
 The **first one** is an md5 hashed **registry key** ("Software\\osu!\\UninstallID"), that is randomly generated when you first open the game.
 
 The **second one** is an md5 hash of your disk drive signature.
+
+### Display City Location
+
+Clients around b1700 and lower had the option to display the city name of the user, which is unused nowadays.
