@@ -20,6 +20,7 @@
             - [[Message]]
             - [[Mode]]
             - [[Mods]]
+            - [[PresenceFilter]]
             - [[QuitState]]
             - [[ReplayAction]]
             - [[ReplayFrame]]
