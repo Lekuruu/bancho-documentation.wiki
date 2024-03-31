@@ -1,0 +1,1 @@
+Also known as the "Missing Beatmap" status. After the server receives this packet, it will redirect it to the other spectators, as well as the player. ([[22 CantSpectate]])
