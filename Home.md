@@ -2,7 +2,7 @@ Welcome to the documentation!
 
 # Bancho
 
-Bancho is a server, that was developed for most of the **in-game player interactions**, like:
+Bancho is a server, that was developed for most of the in-game player interactions, like:
 
 - Login
 - Chat/IRC
@@ -13,7 +13,7 @@ Bancho is a server, that was developed for most of the **in-game player interact
 
 and more!
 
-Nowadays the client will use a **HTTPS** connection to interact with Bancho under [c.ppy.sh](https://c.ppy.sh/),
-but back then [peppy](https://osu.ppy.sh/wiki/en/People/peppy) used a **TCP server** to handle client connections.
+Nowadays the client will use a HTTPS connection to interact with Bancho under [c.ppy.sh](https://c.ppy.sh/),
+but back then [peppy](https://osu.ppy.sh/wiki/en/People/peppy) used a TCP server to handle client connections.
 
-To **learn more** about the technical details, get started on [[this page|Protocol]].
+To learn more about the technical details, get started on [[this page|Protocol]].
