@@ -25,6 +25,10 @@ The server will then respond with a [[LoginReply|5 LoginReply]] packet, containi
 The server will send some additional packets after the login was successful.
 *See [[After Login]]*.
 
+### Differences from TCP to HTTP
+
+The HTTP client always includes a special `osu-token` header with each request. If this header is missing, it means the client wants to log in. The server can specify this header by setting the `cho-token` header to a value on the login response, which the client will then use for all future requests. This process allows the server to recognize and identify each client for every request it makes.
+
 ## Client Info
 
 The client info is separated by "|" and contains the following information:
