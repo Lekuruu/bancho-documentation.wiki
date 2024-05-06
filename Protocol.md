@@ -24,7 +24,7 @@ Please note that modern clients don't support compression anymore!
 
 ### Example
 
-Here is an example for the [[LoginReply|5 LoginReply]] packet:
+Here is an example for the [[LoginReply|5 LoginReply]] packet encoded in hex:
 
 ```
 05 00 00 04 00 00 00 64 00 00 00
