@@ -6,7 +6,7 @@ When a client logs into bancho, it will get a list of all available channels it 
 
 If the server sends `ChannelAvailableAutojoin` packet (e.g. for `#osu` or `#announce`), it will join this channel automatically, like the name suggests.
 
-When the player has joined `#osu`, the client will display the "Welcome to Bancho!" text, indicating that the login process was done successfully.
+When the player has joined `#osu` for the first time, the client will display the "Welcome to Bancho!" text, indicating that the login process was done successfully.
 
 ## Public Messages
 
