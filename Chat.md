@@ -8,6 +8,10 @@ If the server sends `ChannelAvailableAutojoin` packet (e.g. for `#osu` or `#anno
 
 When the player has joined `#osu` for the first time, the client will display the "Welcome to Bancho!" text, indicating that the login process was done successfully.
 
+## Joining Channels
+
+The channel-join process is as simple, as the client sending a [[JoinChannel|63-JoinChannel]] packet, and the server either responding with a [[ChannelJoinSuccess|64-ChannelJoinSuccess]] packet, or revoking it using the [[ChannelRevoked|66-ChannelRevoked]] packet.
+
 ## Public Messages
 
 Public messages get sent to the server with the [[SendMessage|1-SendMessage]] packet, which the server sends to all players in that channel using the [[SendMessage|7-SendMessage]] packet. Just like typical IRC would do as well.
