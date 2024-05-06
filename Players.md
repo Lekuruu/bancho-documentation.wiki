@@ -9,3 +9,7 @@ The client will automatically request player information when pressing F9 in-gam
 ## Player Status
 
 The client can both request and update their status using the [[RequestStatus|3-RequestStatus]] and [[ChangeStatus|0-ChangeStatus]] packets respectively. The user status will be included in the [[UserStats]].
+
+## Friends
+
+When the client logs in, the server will send the current friends list with the [[FriendsList|72-FriendsList]] packet. It can then send the [[AddFriend|73-AddFriend]] and [[RemoveFriend|74-RemoveFriend]] packets, to add/remove friends.
