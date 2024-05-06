@@ -1,4 +1,4 @@
-## Player Information
+## Stats & Presence
 
 Getting player information from bancho has changed a lot over the years. Because of the increasing number of players, peppy needed so make a lot of adjustments to ensure that the server can actually handle the large userbase.
 
@@ -6,7 +6,7 @@ Today the player information is split up in the [[UserPresence]] and the [[UserS
 
 The client will automatically request player information when pressing F9 in-game, using the [[PresenceRequest|97-PresenceRequest]] packet. After it has received the precense of each player, it will sort all players by rank and then request the stats of the visible player-cards with the [[StatsRequest|85-StatsRequest]] packet.
 
-## Player Status
+## Status
 
 The client can both request and update their status using the [[RequestStatus|3-RequestStatus]] and [[ChangeStatus|0-ChangeStatus]] packets respectively. The user status will be included in the [[UserStats]].
 
