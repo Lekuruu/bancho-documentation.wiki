@@ -1,4 +1,4 @@
-## Player Stats
+## Player Information
 
 Getting player information from bancho has changed a lot over the years. Because of the increasing number of players, peppy needed so make a lot of adjustments to ensure that the server can actually handle the large userbase.
 
