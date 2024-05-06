@@ -123,3 +123,10 @@ And here is the structure, when it's set to true:
 |  1   |      uChar       | Timezone + 24   |
 |      |    [[String]]    | City            |
 |      | [[StatusUpdate]] | Status          |
+
+---
+
+> [!WARNING]
+> On versions b501 and below, the maximum value for the total score was `17705429347`.
+> On versions b658 and below, the maximum value was `26931190826`.
+> This is because the `toNextLevel` array had a limit, which caused the bancho connection to crash when going over a certain total score value.
