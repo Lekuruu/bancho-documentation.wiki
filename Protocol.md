@@ -7,7 +7,7 @@ If a connection has been established, the client needs to login, before it can i
 
 ## Packet structure
 
-A bancho packet is serialized with little-endian and is made up of a **header**, containing **packet id** and **packet size**, 
+A bancho packet is serialized in binary with little-endian and is made up of a **header**, containing **packet id** and **packet size**, 
 followed by the **packet content**, which depends on the packet id.
 
 ## Header
