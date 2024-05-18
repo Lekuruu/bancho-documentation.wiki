@@ -1,4 +1,4 @@
-Current Format:
+The current format looks like this:
 
 | Size | Datatype |   Description  |
 |:----:|:--------:|:---------------|
