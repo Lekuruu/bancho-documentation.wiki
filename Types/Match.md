@@ -24,7 +24,7 @@ The bMatch type has changed a lot over the years. The current format looks like 
 
 ---
 
-Sometime in 2015-2016, the multiplayer slot size was changed from 16 to 8. It's unknown when this change was made.
+In b20140522.10, the multiplayer slot size was changed from 16 to 8, if the server set the protocol version to 19. In b20150915.1cuttingedge, the slot size was hard-coded to 16, which removed the protocol version check.
 
 | Size |  Datatype  | Description                                  |
 |:----:|:----------:|:---------------------------------------------|
