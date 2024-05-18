@@ -1,5 +1,3 @@
-The current format looks like this:
-
 | Size | Datatype |   Description  |
 |:----:|:--------:|:---------------|
 |  4   |   sInt   | Time           |
