@@ -7,3 +7,7 @@ If a client is being spectated, it automatically starts sending out [[SendFrames
 ## Stop Spectating
 
 The process is very similar to the procedure above. The client sends out a [[StopSpectating|17-StopSpectating]] packet, the server removes the client from the `#spectator` chat and also notifies the player and other spectators, using the [[SpectatorLeft|14-SpectatorLeft]] and [[FellowSpectatorLeft|43-FellowSpectatorLeft]] packets.
+
+## Can't Spectate
+
+If a spectator doesn't have the beatmap, that the player is currently playing on, the client will send out a [[CantSpectate (21)|21-CantSpectate]] packet. The server will then redirect that to the player, as well as all of the fellow spectators, with the [[CantSpectate (22)|22-CantSpectate]] packet.
