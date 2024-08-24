@@ -51,7 +51,11 @@ The match password can be changed by the host through the [[MatchChangePassword|
 
 ### Locking & Changing slots
 
+...
+
 ### Transferring Host
+
+...
 
 ## Starting & Completing a Match
 
