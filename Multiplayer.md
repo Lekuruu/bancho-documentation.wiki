@@ -19,7 +19,7 @@ The server then proceeds to do the same stuff, as in the match join packet, i.e.
 
 ## Leaving a Match
 
-When the player leaves the match, the client sends a [[LeaveMatch|33-LeaveMatch]] packet. The server then proceeds to remove them from the `#multiplayer` channel, empty their slot and update the match to all other players, as well as all players inside the lobby. If the match ends up being empty, it will be disbanded by the server, using the [[DisbandMatch|28-DisbandMatch]] packet.
+When a player leaves the match, the client sends a [[LeaveMatch|33-LeaveMatch]] packet. The server then proceeds to remove them from the `#multiplayer` channel, empty their slot and update the match to all other players, as well as all players inside the lobby. If the match ends up being empty, it will be disbanded by the server, using the [[DisbandMatch|28-DisbandMatch]] packet.
 
 ## Changing Settings
 
