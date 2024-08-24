@@ -14,7 +14,8 @@ As an example, it's enough to just send a space character as the password, to ma
 
 ## Creating a Match
 
-...
+If a player decides to create a match, the client will send a [[CreateMatch|31-CreateMatch]] request to the server.
+The server then proceeds to do the same stuff, as in the match join packet, i.e. sending a [[MatchJoinFail|37-MatchJoinFail]] packet or [[MatchJoinSuccess|36-MatchJoinSuccess]] packet.
 
 ## Leaving a Match
 
