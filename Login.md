@@ -20,8 +20,6 @@ The server will then respond with a [[LoginReply|5 LoginReply]] packet, containi
 |    -1    | Username/Password incorrect                             |
 |  UserId  | Player has successfully logged in                       |
 
-### After Login
-
 The server will send some additional packets after the login was successful.
 *See [[After Login]]*.
 
