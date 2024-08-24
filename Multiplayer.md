@@ -51,11 +51,11 @@ The match password can be changed by the host through the [[MatchChangePassword|
 
 ### Locking & Changing slots
 
-...
+Client's can change their slot through the [[MatchChangeSlot|38-MatchChangeSlot]] packet, and match host's can lock/kick slots with the [[MatchLock|40-MatchLock]] packet.
 
 ### Transferring Host
 
-...
+The host can transfer the host privileges to another slot, using the [[MatchTransferHost|50-MatchTransferHost]] packet.
 
 ## Starting & Completing a Match
 
