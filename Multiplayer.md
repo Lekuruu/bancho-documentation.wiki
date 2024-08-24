@@ -23,7 +23,35 @@ The server then proceeds to do the same stuff, as in the match join packet, i.e.
 
 ## Changing Settings
 
-...
+### General Settings
+
+There are many packets to change the current state of the match, however most of the settings will get updated through the [[MatchChangeSettings|41-MatchChangeSettings]] packet.
+This includes:
+
+- Match Name
+- Match Type
+- Mode
+- Scoring Type
+- Team Type
+- Freemod
+
+With each update on the match settings, the match state will get updated by the server through the [[UpdateMatch|26-UpdateMatch]] packet. This also includes players inside the lobby.
+
+### Beatmap
+
+Beatmap settings can be changed by the current match hos, through the [[MatchChangeBeatmap|50-MatchChangeBeatmap]] packet.
+
+### Mods
+
+Mods can be changed with the [[MatchChangeMods|51-MatchChangeMods]] packet. Depending on if "Freemod" is active or not, the players can choose individual mods for themselves, which also get updated through that packet.
+
+### Password
+
+The match password can be changed by the host through the [[MatchChangePassword|90-MatchChangePassword]] packet.
+
+### Locking & Changing slots
+
+### Transferring Host
 
 ## Starting & Completing a Match
 
