@@ -16,6 +16,10 @@ As an example, it's enough to just send a space character as the password, to ma
 
 ...
 
+## Leaving a Match
+
+...
+
 ## Changing Settings
 
 ...
