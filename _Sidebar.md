@@ -21,6 +21,7 @@
             - [[Mode]]
             - [[Mods]]
             - [[PresenceFilter]]
+            - [[Privileges]]
             - [[QuitState]]
             - [[ReplayAction]]
             - [[ReplayFrame]]
