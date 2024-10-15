@@ -3,6 +3,7 @@
         - [[Introduction|Protocol]]
         - [[Login]]
             - [[After Login]]
+        - [[PacketEnums]]
         - [[Players]]
         - [[Chat]]
         - [[Spectating]]
