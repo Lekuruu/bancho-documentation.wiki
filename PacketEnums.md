@@ -1,5 +1,5 @@
-
 The order of Packet IDs has changed 4 times in osu!'s lifespan.
+
 I am using the most recent ones for the documentation, as 95% of clients use them:
 
 |            Name             | Id  |
