@@ -1,0 +1,1 @@
+As the name suggests, this will abort the current match and send the players back to the match setup screen.
