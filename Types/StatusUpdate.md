@@ -5,7 +5,7 @@ The current format for the bStatusUpdate looks like this:
 |  1   | [[Status]] | Status      |
 |      | [[String]] | StatusText  |
 |      | [[String]] | Beatmap MD5 |
-|  4   |  [[Mods]]  | Mods        |
+|  2   |  [[Mods]]  | Mods        |
 |  1   |  [[Mode]]  | Play Mode   |
 |  4   |    sInt    | BeatmapId   |
 
