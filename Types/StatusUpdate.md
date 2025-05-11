@@ -9,7 +9,7 @@ The current format for the bStatusUpdate looks like this:
 |  1   |  [[Mode]]  | Play Mode   |
 |  4   |    sInt    | BeatmapId   |
 
-`HINT` Mods got changed to size 4 at protocol version 11
+`HINT` Mods got changed from size 2 to size 4 at protocol version 11
 
 ---
 
