@@ -3,6 +3,13 @@ The server will send some packets after the login was successful.
 > [!NOTE]
 > In order to perform a full login, the client needs to join `#osu`. The client will only display the *"Welcome to Bancho!"* text if this is done. Else it will just be stuck at the *"Receiving Data"* text.
 
+### Protocol Version
+
+It's always a good idea to send the bancho protocol version before doing anything else.
+The latest version at the time of writing is `19`.
+
+Reference: [[75 ProtocolVersion]]
+
 ### Login Reply
 
 This will contain the id of the user that is logging in. If the login failed, it contains an error
