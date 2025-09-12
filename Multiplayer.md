@@ -77,6 +77,7 @@ Clients will send [[MatchScoreUpdate|47-MatchScoreUpdate]] packets, and the serv
 
 Some logic which you might expect to be server-side is actually client-side:
 - If the server sends a match update without the player being present in any of the slot, the client will interpret this as getting kicked from the match
+- If all players die, every player will stop the match and consider it completed
 - In teams mode, if all clients on one team die, every player will stop the match and consider it completed
 - [possibly more]
 
