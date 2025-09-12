@@ -59,4 +59,16 @@ The host can transfer the host privileges to another slot, using the [[MatchTran
 
 ## Starting & Completing a Match
 
-...
+Clients can signal if they have a map or not through the [[MatchHasBeatmap|59-MatchHasBeatmap]] and [[MatchNoBeatmap|54-MatchNoBeatmap]] packets. The server will then update slots and send a [[UpdateMatch|26-UpdateMatch]] packet.
+
+Clients can signal their readiness by using the [[MatchReady|39-MatchReady]] and [[MatchNotReady|55-MatchNotReady]] packets. The server will then update slots and send a [[UpdateMatch|26-UpdateMatch]] packet.
+
+Once the match host sends a [[MatchStart|44-MatchStart]] packet, server will send a [[MatchStart|46-MatchStart]] packet to all players in the room. Clients will start loading the map, and once they are loaded, send a [[MatchLoadComplete|52-MatchLoadComplete]] packet. Once every player is loaded, the server will send a [[MatchAllPlayersLoaded|53-MatchAllPlayersLoaded]] packet and the beatmap will start playing. Since clients do not load a map while tabbed out, and some players can be AFK for long periods, it is recommended to start the match after a set period (bancho does this after 1 minute, which is way too long).
+
+Clients can skip the intro of a beatmap by sending a [[MatchSkip|60-MatchSkip]] packet. Server will relay a [[MatchPlayerSkipped|81-MatchPlayerSkipped]] packet to let players know who wants to skip in the in-game leaderboard. Once all players want to skip, server will send a [[MatchSkip|61-MatchSkip]] packet, and clients will skip the intro.
+
+Once a client has finished a map, it will send a [[MatchComplete|49-MatchComplete]] packet. Server will update the slot to add the "Complete" flag. Once all *Playing* players are done, server will send a [[MatchComplete|58-MatchComplete]] packet to the players, who will display match results.
+
+## Playing a match
+
+Clients will send [[MatchScoreUpdate|47-MatchScoreUpdate]] packets, and the server will relay them as [[MatchScoreUpdate|48-MatchScoreUpdate]] packets. Determining update frequency is left as an exercise to the reader.
