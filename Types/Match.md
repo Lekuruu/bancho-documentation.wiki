@@ -13,7 +13,7 @@ The bMatch type has changed a lot over the years. The current format looks like 
 |      | [[String]] | Beatmap Checksum                             |
 |  16  | char * 16  | Slot Status for each Slot                    |
 |  16  | char * 16  | Slot Team for each Slot                      |
-|  64  | sInt * 16  | PlayerId for each Slot                       |
+|      | sInt * n   | PlayerId for each non-empty\* Slot           |
 |  4   |    sInt    | PlayerId of Host                             |
 |  1   |    char    | Mode                                         |
 |  1   |    char    | Scoring Type                                 |
@@ -21,6 +21,8 @@ The bMatch type has changed a lot over the years. The current format looks like 
 |  1   |    bool    | Freemod                                      |
 |  64  | sInt * 16  | Mods for each Slot (only if freemod is true) |
 |  4   |    sInt    | Match Seed for the osu!mania "Random" mod    |
+
+*According to the slot status, "non-empty" would refer to (NotReady | Ready | NoMap | Playing | Complete). Depending on version, clients might also read the PlayerId even if the slot is empty.
 
 ---
 
