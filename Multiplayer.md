@@ -72,3 +72,14 @@ Once a client has finished a map, it will send a [[MatchComplete|49-MatchComplet
 ## Playing a match
 
 Clients will send [[MatchScoreUpdate|47-MatchScoreUpdate]] packets, and the server will relay them as [[MatchScoreUpdate|48-MatchScoreUpdate]] packets. Determining update frequency is left as an exercise to the reader.
+
+## Special behavior
+
+Some logic which you might expect to be server-side is actually client-side:
+- If the server sends a match update without the player being present in any of the slot, the client will interpret this as getting kicked from the match
+- In teams mode, if all clients on one team die, every player will stop the match and consider it completed
+- [possibly more]
+
+## Tag4
+
+Be the hero to fill this in
