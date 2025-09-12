@@ -39,7 +39,7 @@ With each update on the match settings, the match state will get updated by the 
 
 ### Beatmap
 
-Beatmap settings can be changed by the current match host, through the [[MatchChangeBeatmap|50-MatchChangeBeatmap]] packet.
+Beatmap settings can be changed by the current match host, through the [[MatchChangeBeatmap|50-MatchChangeBeatmap]] packet. Modern clients might also use the [[MatchChangeSettings|41-MatchChangeSettings]] packet.
 
 ### Mods
 
