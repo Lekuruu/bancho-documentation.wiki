@@ -52,7 +52,7 @@ Reference: [[Players]] ([[11 UserStats]], [[83 UserPresence]], [[95 UserPresence
 
 ### Menu Icon (optional)
 
-A packet that was introduced in bXXX, which contains a link to an image, which will be displayed
+A packet that was introduced in b535, which contains a link to an image, which will be displayed
 inside the menu. Additionally, there is a link that the player will be redirected to when they click
 on the image.
 
