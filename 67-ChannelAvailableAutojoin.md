@@ -1,3 +1,5 @@
+This packet will make the client join the channel automatically, without the user having to select it from the channel listing.
+
 | Size |  Datatype   |   Description    |
 |:----:|:-----------:|:----------------:|
 |      | [[String]]  |   Channel Name   |
