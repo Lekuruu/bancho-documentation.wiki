@@ -1,3 +1,6 @@
+This packet will add a channel to the channel listing.  
+If the channel happens to be `#osu`, the client will join it automatically.
+
 | Size |  Datatype   |   Description    |
 |:----:|:-----------:|:----------------:|
 |      | [[String]]  |   Channel Name   |
