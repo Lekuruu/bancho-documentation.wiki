@@ -2,4 +2,4 @@
 |:----:|:-----------:|:----------------:|
 |      | [[String]]  |   Channel Name   |
 |      | [[String]]  |   Channel Topic  |
-|      |    s16      |   User Count     |
+|   2  |    s16      |   User Count     |
