@@ -1,0 +1,1 @@
+Sent by the server when every player has finished playing.
