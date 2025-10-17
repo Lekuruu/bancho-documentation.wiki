@@ -17,7 +17,7 @@ Here are the possible error codes:
 |    -5    |     b1807     | A server-side error occurred                            |
 |    -4    |     b1672     | The account was not yet activated                       |
 |    -3    |     b600      | The account was banned                                  |
-|    -2    |   b282.test   | Update is needed                                        |
+|    -2    |   b282.test   | Update is required                                      |
 |    -1    |   b282.test   | Username/Password incorrect                             |
 |  UserId  |               | Player has successfully logged in                       |
 
