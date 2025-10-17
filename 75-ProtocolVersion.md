@@ -1,4 +1,4 @@
-Sending the protocol version to the client is essential to make some features work.
+Sending the protocol version to the client is essential to make some features work. First introduced in version `b487`.
 
 | Size |  Datatype   |   Description    |
 |:----:|:-----------:|:----------------:|
