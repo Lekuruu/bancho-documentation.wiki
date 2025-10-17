@@ -1,0 +1,1 @@
+Will force-restart the game if an update was found and downloaded, no matter what.
