@@ -1,0 +1,1 @@
+Indicates that all channels have been sent to the client via. the [[Channel Available|65 ChannelAvailable]] packets.
