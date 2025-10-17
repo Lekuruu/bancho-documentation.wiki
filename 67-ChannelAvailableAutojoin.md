@@ -6,7 +6,7 @@
 
 ## Version Differences
 
-Before `b20120725`, the packet only contained the channel name:
+Before `b20120725` (or protocol version `9`), the packet only contained the channel name:
 
 | Size |  Datatype   |   Description    |
 |:----:|:-----------:|:----------------:|
