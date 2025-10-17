@@ -7,7 +7,7 @@
 
 ---
 
-In versions around **b20121223** and lower, the sender id is not present anymore:
+In versions around **b20121223** and lower, the sender id is not implemented:
 
 | Size |  Datatype  | Description              |
 |:----:|:----------:|:-------------------------|
