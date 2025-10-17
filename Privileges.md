@@ -3,8 +3,8 @@
 | Player           | 1     |
 | Nominator        | 2     |
 | Supporter        | 4     |
-| Owner            | 8     |
-| Developer        | 16    |
+| Friend           | 8     |
+| Peppy            | 16    |
 | Tournament Staff | 32    |
 
 > [!NOTE]
