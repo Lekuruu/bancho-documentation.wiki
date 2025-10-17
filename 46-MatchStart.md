@@ -1,0 +1,1 @@
+Sent by the server to all players in the match when the host has started the round.
