@@ -1,0 +1,1 @@
+Sent by the server when all players have sent a skip request.
