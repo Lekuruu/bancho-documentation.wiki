@@ -1,0 +1,1 @@
+Not a lot happens with this packet. Internally, it will simply set a `Restricted` flag to `true`.
