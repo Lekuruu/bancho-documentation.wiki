@@ -2,6 +2,6 @@ Sending the protocol version to the client is essential to make some features wo
 
 | Size |  Datatype   |   Description    |
 |:----:|:-----------:|:----------------:|
-|  4   | Int | Protocol version |
+|  4   | Int         | Protocol version |
 
 Current protocol version is: `19`
