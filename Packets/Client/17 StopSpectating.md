@@ -1,6 +1,5 @@
+The client wants to stop spectating. (Read more at [[Spectating]])  
 This packet does not contain any data.
-
-The client wants to stop spectating. (Read more at [[Spectating]])
 
 The server performs the following operations:
 - Removes the client from the target's spectator list
