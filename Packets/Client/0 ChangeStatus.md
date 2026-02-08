@@ -13,4 +13,4 @@ The server then distributes the updated stats to:
 > [!NOTE]
 > From ~2008-2011, the status of every player was automatically sent to each client by the server.
 > Nowadays, clients use a polling-based approach, where information is requested when necessary.
-> Read more at [[Players]]
+> Read more at [[Players]].
