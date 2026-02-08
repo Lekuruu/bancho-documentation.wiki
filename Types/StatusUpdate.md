@@ -9,9 +9,6 @@ The current format for the bStatusUpdate looks like this:
 |  1   |  [[Mode]]  | Play Mode   |
 |  4   |    sInt    | BeatmapId   |
 
-> [!NOTE]
-> Mods got changed from size 2 to size 4 at protocol version 11
-
 ## History
 
 In the earliest version **b282**, the status update included a conditional check based on the status value. If the status was not "Unknown" (7), it would read the remaining fields:
