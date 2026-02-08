@@ -20,7 +20,7 @@ followed by the **packet content**, which depends on the packet id.
 |  ?   |          |   Content    |
 
 If the compression boolean is true, the content is compressed with gzip.
-Please note that modern clients don't support compression anymore!
+However, please note that modern clients don't support compression anymore, since HTTP already supports this by default.
 
 ### Example
 
