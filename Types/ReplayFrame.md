@@ -20,7 +20,7 @@ In the original implementation **b282**, the left and right mouse buttons were s
 
 ---
 
-In **b374**, the ButtonState enum was introduced to support keyboard keys (K1, K2, etc). The second byte after the ButtonState was kept for backwards compatibility with older replays:
+In **b374**, the ButtonState enum was introduced to support keyboard keys. The second byte after the ButtonState was kept for backwards compatibility with older replays:
 
 | Size |    Datatype     | Description             |
 |:----:|:---------------:|:------------------------|
