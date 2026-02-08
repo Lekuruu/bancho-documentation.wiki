@@ -1,13 +1,11 @@
-From **b1788** until today, this format is used:
-
 | Size |   Datatype   | Description |
 |:----:|:------------:|:------------|
-|  2   |    sShort    | Length      |
+|  2   |    uShort    | Length      |
 |      | List of sInt | Int List    |
 
----
+## History
 
-In versions **b1719** and below, the length datatype was changed:
+The IntList was first introduced in **b452** with a sInt length prefix:
 
 | Size |   Datatype   | Description |
 |:----:|:------------:|:------------|
@@ -16,9 +14,9 @@ In versions **b1719** and below, the length datatype was changed:
 
 ---
 
-In version **b338** and lower, the datatype was changed back again to a sShort:
+In **b1788**, the length prefix was changed to uShort:
 
 | Size |   Datatype   | Description |
 |:----:|:------------:|:------------|
-|  2   |    sShort    | Length      |
+|  2   |    uShort    | Length      |
 |      | List of sInt | Int List    |
