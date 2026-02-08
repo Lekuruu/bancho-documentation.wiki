@@ -104,7 +104,7 @@
                 - [[24 Announce]]
                 - [[26 UpdateMatch]]
                 - [[27 NewMatch]]
-                - [[28 DisbandMatch]]
+                - [[28 MatchDisband]]
                 - [[34 LobbyJoin]]
                 - [[35 LobbyPart]]
                 - [[36 MatchJoinSuccess]]
