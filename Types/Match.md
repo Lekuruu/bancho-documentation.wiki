@@ -287,4 +287,26 @@ In **b20130418**, the match seed was added for the osu!mania "Random" mod (proto
 
 ---
 
-In **b20140522.10**, the multiplayer slot size was changed from 8 to 16, if the server set the protocol version to 19. In b20150915.1cuttingedge, the slot size was hard-coded to 16, which removed the protocol version check.
+In **b20140522.10**, the multiplayer slot size was changed from 8 to 16, if the server set the protocol version to 19. In b20150915.1cuttingedge, the slot size was hard-coded to 16, which removed the protocol version check:
+
+| Size |  Datatype  | Description                                  |
+|:----:|:----------:|:---------------------------------------------|
+|  2   |   sShort   | MatchId                                      |
+|  1   |    bool    | In Progress                                  |
+|  1   |    char    | Match Type                                   |
+|  4   |    sInt    | Mods                                         |
+|      | [[String]] | Name                                         |
+|      | [[String]] | Password                                     |
+|      | [[String]] | Beatmap Text                                 |
+|  4   |    sInt    | BeatmapId                                    |
+|      | [[String]] | Beatmap Checksum                             |
+|  16  | char * 16  | Slot Status for each Slot                    |
+|  16  | char * 16  | Slot Team for each Slot                      |
+|      | sInt * n   | PlayerId for each non-empty Slot             |
+|  4   |    sInt    | PlayerId of Host                             |
+|  1   |    char    | Mode                                         |
+|  1   |    char    | Scoring Type                                 |
+|  1   |    char    | Team Type                                    |
+|  1   |    bool    | Freemod                                      |
+|  64  | sInt * 16  | Mods for each Slot (only if freemod is true) |
+|  4   |    sInt    | Match Seed for the osu!mania "Random" mod    |
