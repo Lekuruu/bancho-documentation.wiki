@@ -1,4 +1,4 @@
-This packet has the same behaviour as the [[MatchUpdate|26 MatchUpdate]] packet.
+This packet notifies clients in the lobby that a new match has been created.
 
 | Size | Datatype  | Description |
 |:----:|:---------:|:-----------:|

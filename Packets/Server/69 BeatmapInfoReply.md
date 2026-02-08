@@ -1,4 +1,4 @@
-This will get sent as a result of the [[BeatmapInfoRequest]] packet.
+This packet is sent as a response to the [[beatmap info request|68 BeatmapInfo]] packet.
 
 | Size |        Datatype         | Description        |
 |:----:|:-----------------------:|:-------------------|

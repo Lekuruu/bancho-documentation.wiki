@@ -1,1 +1,3 @@
-This will make the "Waiting for players..." screen disappear.
+This packet signals that all players in the match have finished loading and gameplay can begin.
+
+This packet is sent to all players in the match once every player with a "playing" slot status has sent the [[MatchLoadComplete|52 MatchLoadComplete]] packet, indicating they have finished loading the beatmap. After receiving this, the "Waiting for players..." screen disappears and gameplay starts for all players.
