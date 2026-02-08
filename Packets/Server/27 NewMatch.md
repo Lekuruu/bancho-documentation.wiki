@@ -1,4 +1,4 @@
-This has basically the same behaviour as the [[UpdateMatch|26 UpdateMatch]] packet.
+This packet has the same behaviour as the [[MatchUpdate|26 MatchUpdate]] packet.
 
 | Size | Datatype  | Description |
 |:----:|:---------:|:-----------:|

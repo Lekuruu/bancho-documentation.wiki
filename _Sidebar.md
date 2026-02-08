@@ -102,7 +102,7 @@
                 - [[22 CantSpectate]]
                 - [[23 GetAttension]]
                 - [[24 Announce]]
-                - [[26 UpdateMatch]]
+                - [[26 MatchUpdate]]
                 - [[27 NewMatch]]
                 - [[28 MatchDisband]]
                 - [[34 LobbyJoin]]
