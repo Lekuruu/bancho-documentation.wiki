@@ -1,1 +1,3 @@
-The client requests their status/presence, which the server will respond to with a [[11 UserStats]] packet.
+This packet does not contain any data.
+
+The client requests their own stats & presence. The server responds with a [[11 UserStats]] packet containing the player's updated info.
