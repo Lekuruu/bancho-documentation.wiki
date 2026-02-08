@@ -1,6 +1,7 @@
-When the client notices that spectators have joined, it will send this packet.
-The server will then redirect the frames to all of the spectators with the [[SpectateFrames|15 SpectateFrames]] packet.
+When the client has active spectators, it sends replay frames for them to view. (Read more at [[Spectating]])
 
 | Size |       Datatype        | Description      |
 |:----:|:---------------------:|:-----------------|
 |      | [[ReplayFrameBundle]] | Spectator Frames |
+
+The server broadcasts the frame bundle to all spectators via [[15 SpectateFrames]].
