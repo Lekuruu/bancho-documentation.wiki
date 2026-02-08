@@ -111,7 +111,7 @@ In **b1788**, the user stats were split from user presence. The Completeness enu
 |  8   |    sLongLong     | Total Score  |
 |  4   |       sInt       | Rank         |
 
-As explained in [[the UserStats server packet documentation|Server/11-UserStats]], the presence data is now sent separately via the [[UserPresence]] type.
+As explained in [[the UserStats server packet documentation|11-UserStats]], the presence data is now sent separately via the [[UserPresence]] type.
 
 ---
 
