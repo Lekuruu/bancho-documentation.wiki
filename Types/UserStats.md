@@ -43,6 +43,7 @@ When newstats was true:
 
 > [!WARNING]
 > On versions b501 and below, the maximum value for the total score was `17705429347`.
+> This is because the `toNextLevel` array had a limit, which caused the bancho connection to crash when going over a certain total score value.
 
 ---
 
@@ -130,6 +131,15 @@ In **b20120723** (protocol version 8), performance points (PP) were added:
 
 ---
 
-In **b20250306**, the PP datatype was changed from sShort to uShort due to players exceeding the signed 16-bit integer limit.
-> On versions b658 and below, the maximum value was `26931190826`.
-> This is because the `toNextLevel` array had a limit, which caused the bancho connection to crash when going over a certain total score value.
+In **b20250306**, the PP datatype was changed from sShort to uShort due to players exceeding the signed 16-bit integer limit:
+
+| Size |     Datatype     | Description  |
+|:----:|:----------------:|:-------------|
+|  4   |       sInt       | UserId       |
+|      | [[StatusUpdate]] | Status       |
+|  8   |    sLongLong     | Ranked Score |
+|  4   |      float       | Accuracy     |
+|  4   |       sInt       | Play Count   |
+|  8   |    sLongLong     | Total Score  |
+|  4   |       sInt       | Rank         |
+|  2   |      uShort      | PP           |
