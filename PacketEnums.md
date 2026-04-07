@@ -26,7 +26,7 @@ I am using the most recent ones for the documentation, as 95% of clients use the
 |         ErrorReport         | 20  |
 |        CantSpectate         | 21  |
 |        CantSpectate         | 22  |
-|        GetAttension         | 23  |
+|        GetAttention         | 23  |
 |          Announce           | 24  |
 |     SendPrivateMessage      | 25  |
 |         UpdateMatch         | 26  |
