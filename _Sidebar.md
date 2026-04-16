@@ -100,7 +100,7 @@
                 - [[15 SpectateFrames]]
                 - [[19 VersionUpdate]]
                 - [[22 CantSpectate]]
-                - [[23 GetAttension]]
+                - [[23 GetAttention]]
                 - [[24 Announce]]
                 - [[26 MatchUpdate]]
                 - [[27 NewMatch]]
