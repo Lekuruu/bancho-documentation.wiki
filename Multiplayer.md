@@ -1,7 +1,7 @@
 ## Joining a Match
 
 When joining the lobby, the server will send all currently available matches to the client, using the [[NewMatch|27-NewMatch]] packet.
-It may also update the match, using the [[UpdateMatch|26-UpdateMatch]] packet.
+It may also update the match, using the [[UpdateMatch|26-MatchUpdate]] packet.
 
 If the player decides to join a match, the client will send a [[JoinMatch|32-JoinMatch]] request packet.
 After the server has done the necessary checks, it either refuses the join request, using the [[MatchJoinFail|37-MatchJoinFail]] packet, or the opposite, using the [[MatchJoinSuccess|36-MatchJoinSuccess]] packet.
@@ -9,7 +9,7 @@ The server will also put the player inside the `#multiplayer` channel, as well a
 
 ### Passwords
 
-The client will only ask the player for the password, if the [[NewMatch|27-NewMatch]] or [[UpdateMatch|26-UpdateMatch]] packet have a non-empty password.
+The client will only ask the player for the password, if the [[NewMatch|27-NewMatch]] or [[UpdateMatch|26-MatchUpdate]] packet have a non-empty password.
 As an example, it's enough to just send a space character as the password, to make this happen.
 
 ## Creating a Match
@@ -35,7 +35,7 @@ This includes:
 - Team Type
 - Freemod
 
-With each update on the match settings, the match state will get updated by the server through the [[UpdateMatch|26-UpdateMatch]] packet. This also includes players inside the lobby.
+With each update on the match settings, the match state will get updated by the server through the [[UpdateMatch|26-MatchUpdate]] packet. This also includes players inside the lobby.
 
 ### Beatmap
 
@@ -59,9 +59,9 @@ The host can transfer the host privileges to another slot, using the [[MatchTran
 
 ## Starting & Completing a Match
 
-Clients can signal if they have a map or not through the [[MatchHasBeatmap|59-MatchHasBeatmap]] and [[MatchNoBeatmap|54-MatchNoBeatmap]] packets. The server will then update slots and send a [[UpdateMatch|26-UpdateMatch]] packet.
+Clients can signal if they have a map or not through the [[MatchHasBeatmap|59-MatchHasBeatmap]] and [[MatchNoBeatmap|54-MatchNoBeatmap]] packets. The server will then update slots and send a [[UpdateMatch|26-MatchUpdate]] packet.
 
-Clients can signal their readiness by using the [[MatchReady|39-MatchReady]] and [[MatchNotReady|55-MatchNotReady]] packets. The server will then update slots and send a [[UpdateMatch|26-UpdateMatch]] packet.
+Clients can signal their readiness by using the [[MatchReady|39-MatchReady]] and [[MatchNotReady|55-MatchNotReady]] packets. The server will then update slots and send a [[UpdateMatch|26-MatchUpdate]] packet.
 
 Once the match host sends a [[MatchStart|44-MatchStart]] packet, server will send a [[MatchStart|46-MatchStart]] packet to all players in the room. Clients will start loading the map, and once they are loaded, send a [[MatchLoadComplete|52-MatchLoadComplete]] packet. Once every player is loaded, the server will send a [[MatchAllPlayersLoaded|53-MatchAllPlayersLoaded]] packet and the beatmap will start playing. Since clients do not load a map while tabbed out, and some players can be AFK for long periods, it is recommended to start the match after a set period (bancho does this after 1 minute, which is way too long).
 
