@@ -26,7 +26,7 @@ Server-sent messages include sender and content:
 
 | Size | Datatype | Description       |
 |:----:|:--------:|:------------------|
-|      | [[String]] | Sender          |
+|      | [[String]] | Sender/Target   |
 |      | [[String]] | Content         |
 |  1   |   bool   | Is Direct Message |
 
