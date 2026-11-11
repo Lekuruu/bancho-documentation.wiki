@@ -1,4 +1,4 @@
-When the client has established a connection to the server, it will send the following information separated by "\\r\\n":
+When the client has established a connection to the server, it will send the following information separated by "\\n":
 
 |    Name     | Description                           |
 |:-----------:|:--------------------------------------|
